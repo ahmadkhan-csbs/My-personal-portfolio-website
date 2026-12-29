@@ -27,6 +27,7 @@
     body.light {
       background-color: var(--bg-light);
       color: var(--text-light);
+      --primary: #006493;
     }
     header {
       padding: 2rem; display: flex; justify-content: space-between; align-items: center;
@@ -49,7 +50,7 @@
     }
     .skills, .projects {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
       gap: 1rem;
     }
     .card {
@@ -61,6 +62,8 @@
     .contact a {
       display: inline-block;
       margin: 0.5rem;
+      max-width: calc(100% - 1rem);
+      overflow-wrap: anywhere;
       color: var(--primary);
       text-decoration: none;
     }
